@@ -29,7 +29,8 @@ fecha y categoría,
 
 #### Criterios de aceptación
 
-- Los nuevos datos deben ser válidos.
+- El usuario debe poder modificar el importe, la fecha y la categoría de un gasto existente.
+- Los nuevos valores deben cumplir las mismas validaciones que en el registro de un gasto.
 - Los cambios deben almacenarse de forma persistente.
 
 
@@ -46,7 +47,7 @@ fecha y categoría,
 - El usuario debe poder seleccionar el gasto que se desea eliminar.
 - El gasto eliminado debe desaparecer del listado de gastos.
 - La eliminación de dicho gasto debe ser persistente.
-- Los calculos que se vean afectados deben actualizarse.
+- Los cálculos que se vean afectados deben actualizarse.
 
 
 ### Historia 04. Crear una categoría
@@ -69,14 +70,17 @@ fecha y categoría,
 
 **Como** usuario,
 
-**quiero** disponer de categorías,
+**quiero** disponer de categorías predefinidas y personalizadas,
 
 **para** clasificar mis gastos fácilmente.
 
 #### Criterios de aceptación
 
-- El sistema debe propocionar categorías predefinidas y permitir la creación de categorias personales.
-- El usuario debe poder seleccionar cualquiera de las categorías al registrar o modificar un gasto. 
+- El sistema debe ofrecer categorías predefinidas y mostrar junto a ellas las categorías personalizadas que haya creado el usuario.
+- El usuario debe poder seleccionar cualquiera de las categorías al registrar o modificar un gasto.
+
+
+## 2. Consulta y visualización de gastos
 
 ### Historia 06. Consultar los gastos
 
@@ -84,13 +88,13 @@ fecha y categoría,
 
 **quiero** consultar mis gastos en una tabla o listado,
 
-**para** observar mis gastos registrados.
+**para** revisar mis gastos registrados.
 
 #### Criterios de aceptación
 
-- Se debe mostrar el importe, fecha y categoría de cada uno de los gastos.
+- Deben mostrarse el importe, la fecha y la categoría de cada uno de los gastos.
 - El listado debe reflejar las incorporaciones, modificaciones y eliminaciones realizadas sobre los gastos.
-- El usuario debe poder consultar todos los datos almacenados previamente.
+- Los gastos guardados deben seguir disponibles para su consulta al reiniciar la aplicación.
 
 
 ### Historia 07. Ver los gastos de forma gráfica
@@ -99,13 +103,12 @@ fecha y categoría,
 
 **quiero** ver mis gastos mediante gráficos,
 
-**para** comprender como se distribuyen entre las distintas categorías.
+**para** comprender cómo se distribuyen entre las distintas categorías.
 
 #### Criterios de aceptación
 
-- El sistema debe proporcionar diagramas de barras o diagramas circulares.
-- Los gastos deben agruparse por categorías.
-- Los importes representados deben coincidir con los gastos correspondientes.
+- El sistema debe mostrar al menos un tipo de gráfico de gastos, de barras o circular.
+- El valor representado por cada categoría debe corresponder a la suma de los importes de sus gastos.
 - Los gráficos deben respetar los filtros activos.
 
 
@@ -121,7 +124,7 @@ fecha y categoría,
 
 - El usuario debe poder seleccionar uno o varios meses.
 - Solo deben mostrarse los gastos correspondientes a los meses seleccionados.
-- Los resultados deben acutalizarse cuando se modifique el filtro.
+- Los resultados deben actualizarse cuando se modifique el filtro.
 
 
 ### Historia 09. Filtrar gastos por intervalo de fechas
@@ -160,7 +163,7 @@ fecha y categoría,
 
 **quiero** combinar diferentes filtros de gastos,
 
-**para** realizar consultar más específicas.
+**para** realizar consultas más específicas.
 
 #### Criterios de aceptación
 
@@ -169,6 +172,8 @@ fecha y categoría,
 - Los resultados del filtrado deben aplicarse tanto al listado como a los gráficos.
 - El usuario debe poder desactivar los filtros aplicados.
 
+
+## 3. Alertas y notificaciones
 
 ### Historia 12. Configurar una alerta general
 
@@ -236,6 +241,8 @@ fecha y categoría,
 - Las notificaciones deben seguir disponibles después de haber sido leídas y al volver a abrir la aplicación.
 
 
+## 4. Cuentas de gastos compartidas
+
 ### Historia 16. Crear una cuenta compartida equitativa
 
 **Como** usuario,
@@ -247,7 +254,7 @@ fecha y categoría,
 #### Criterios de aceptación
 
 - El usuario debe poder indicar el nombre de la cuenta y los nombres de sus participantes.
-- Todos los participantes deben asumir la misma proporción de cada gasto.
+- El reparto debe ser equitativo por defecto. Todos los participantes deben asumir la misma proporción de cada gasto.
 - El saldo inicial de cada participante debe ser cero.
 - La lista de participantes no debe poder modificarse después de crear la cuenta.
 - La cuenta debe almacenarse de forma persistente.
@@ -304,6 +311,8 @@ fecha y categoría,
 - La suma de los saldos de todos los participantes debe ser igual a cero.
 
 
+## 5. Importación de datos
+
 ### Historia 20. Importar gastos desde un fichero externo
 
 **Como** usuario,
@@ -320,6 +329,8 @@ fecha y categoría,
 - El sistema debe detectar e informar de los datos incorrectos que impidan la importación.
 - Los gastos importados deben almacenarse de forma persistente y estar disponibles para su consulta.
 
+
+## 6. Interfaz de línea de comandos
 
 ### Historia 21. Registrar un gasto desde la terminal
 
@@ -347,7 +358,7 @@ fecha y categoría,
 
 #### Criterios de aceptación
 
-- El usuario debe poder identificar el gasto que desea modificar e indicar los nuevos valores mediante un comando.
+- El usuario debe poder identificar el gasto y modificar su importe, su fecha y su categoría mediante un comando.
 - Deben aplicarse las mismas validaciones que en la interfaz gráfica.
 - El sistema debe informar del resultado de la operación.
 - Los cambios deben almacenarse de forma persistente y reflejarse en la interfaz gráfica.
