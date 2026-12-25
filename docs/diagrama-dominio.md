@@ -1,3 +1,9 @@
 # Diagrama de clases del dominio
+### 1. Introducción
+Para la elaboración del diagrama de dominio hemos partido de los requisitos encontrados en el enunciado de la práctica y de las historias 
+de usuarios que hemos definido en base a esos mismos requisitos. Durante el desarrollo del diagrama, tomamos como referencia el modelo de dominio de *AppMusic*, trabajado en las sesiones de prácticas.
+
+Con el objetivo de facilitar la comprensión del diagrama, hemos representado únicamente los atributos, operaciones, servicios y repositorios que consideramos más relevantes.
+Los detalles relativos a la interfaz gráfica, persistencia y los patrones de diseño se desarrollarán en sus correspondientes apartados de la documentación.
 
 ![Diagrama de clases de Gestión de Gastos](Imagenes/diagrama-dominio.png)
