@@ -2,7 +2,7 @@
 
 ## 1\. Introducción
 
-Para la elaboración del diagrama de interacción hemos seleccionado la historia de usuario 01, **Registrar un gasto**, definida en el documento de \[historias de usuario](historias-usuario.md).
+Para la elaboración del diagrama de interacción hemos seleccionado la historia de usuario 01, **Registrar un gasto**, definida en el documento de [Historias de usuario](docs/historias-usuario.md).
 
 Hemos elegido esta funcionalidad por ser una de las principales operaciones de la aplicación y porque permite representar la interacción entre la interfaz gráfica, el controlador, el repositorio y el servicio de alertas.
 
@@ -10,7 +10,7 @@ Hemos elegido esta funcionalidad por ser una de las principales operaciones de l
 
 ## 2\. Diagrama de secuencia
 
-![Diagrama de interacción](./imagenes/diagrama-interaccion.png)
+![Diagrama de interacción](./Imagenes/diagrama-interaccion.png)
 
 ## 3\. Participantes
 
