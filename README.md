@@ -4,7 +4,7 @@ Proyecto en grupo de practicas de la asignatura Tecnología del Desarrollo de So
 
 
 
-### ***Integrantes:***
+## ***Integrantes:***
 
 
 
@@ -28,11 +28,42 @@ Proyecto en grupo de practicas de la asignatura Tecnología del Desarrollo de So
 
 
 
+## **Descripción del proyecto**
 
 
 
+Se trata de una aplicación de escritorio cuyo objetivo es la gestión y el control de gastos personales y compartidos.
 
 
 
+La aplicación permitirá:
 
+
+
+* Registrar, modificar y eliminar gastos.
+* Gestionar categorías.
+* Consultar y visualizar gastos mediante tablas y gráficos.
+* Filtrar gastos por fechas, meses y categorías.
+* Configurar alertas y consultar el historial de notificaciones.
+* Gestionar cuentas de gastos compartidas.
+* Importar gastos desde ficheros externos.
+* Gestionar gastos mediante una línea de comandos.
+
+
+
+## ***Enlaces Documentación:***
+
+
+
+\- \[Historias de usuario](docs/historias-usuario.md)
+
+\- \[Diagrama de dominio](docs/diagrama-dominio.md)
+
+\- \[Diagrama de interacción](docs/diagrama-interaccion.md)
+
+#### 
+
+***Ejecución de la aplicación:***
+...
+---
 
