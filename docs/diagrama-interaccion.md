@@ -10,7 +10,7 @@ Hemos elegido esta funcionalidad por ser una de las principales operaciones de l
 
 ## 2\. Diagrama de secuencia
 
-!\[Diagrama de interacción del registro de un gasto](imagenes/diagrama-interaccion.png)
+!\[Diagrama de interacción del registro de un gasto](Imagenes/diagrama-interaccion.png)
 
 
 

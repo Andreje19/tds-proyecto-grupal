@@ -55,11 +55,11 @@ La aplicación permitirá:
 
 
 
-\- \[Historias de usuario](docs/historias-usuario.md)
+- [Historias de usuario](docs/historias-usuario.md)
 
-\- \[Diagrama de dominio](docs/diagrama-dominio.md)
+- [Diagrama de dominio](docs/diagrama-dominio.md)
 
-\- \[Diagrama de interacción](docs/diagrama-interaccion.md)
+- [Diagrama de interacción](docs/diagrama-interaccion.md)
 
 #### 
 
