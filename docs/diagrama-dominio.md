@@ -25,11 +25,10 @@ Hemos utilizado una **relación de composición** entre `CuentaCompartida` y `Pa
 depende de esta. De esta forma, una persona podrá participar en diferentes cuentas con saldos independientes.
 
 Para representar los diferentes tipos de reparto hemos utilizado el atributo `tipoReparto` de la clase `CuentaCompartida` y el atributo opcional `porcentaje` de la
-clase `Participante`. Por defecto el reparto será equitativo, pero en caso de establecerse un reparto proporcionar, los porcentajes deberán ser de valor
-positivo y sumar exactamente el `100%`.
+clase `Participante`. Por defecto, el reparto será equitativo, pero en caso de establecerse un reparto proporcional, los porcentajes deberán ser mayores o iguales a cero y sumar exactamente el `100%`.
 
 Por último, hemos decidido representar el saldo como un atributo derivado, puesto que puede calcularse a partir de los gastos registrados y la parte que le 
-corresponde asumir a cada participante. Siguiendo el patrón *Experto* de GRASP, hemos asigando esta responsabilidad a `CuentaCompartida`, ya que dispone de la 
+corresponde asumir a cada participante. Siguiendo el patrón *Experto* de GRASP, hemos asignado esta responsabilidad a `CuentaCompartida`, ya que dispone de la 
 información necesaria para realizar dicho cálculo.
 
 ### c. Filtrado de gastos
