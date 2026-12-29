@@ -61,6 +61,8 @@ La aplicación permitirá:
 
 - [Diagrama de interacción](docs/diagrama-interaccion.md)
 
+- [Arquitectura del proyecto](docs/arquitectura.md)
+
 #### 
 
 ***Ejecución de la aplicación:***
