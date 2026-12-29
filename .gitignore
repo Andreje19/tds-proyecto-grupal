@@ -8,10 +8,6 @@ target/
 .settings/
 bin/
 
-# IntelliJ IDEA
-.idea/
-*.iml
-
 # Java
 *.class
 
